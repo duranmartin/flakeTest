@@ -2,8 +2,9 @@
   description = "RocketCEA dev shell using local nixpkgs directly";
 
   inputs = {
-    nixpkgs.url = "path:/home/duran/projects/nixpkgs";
-    # nixpkgs.url = "github:duranmartin/nixpkgs/python-rocketcea";
+    # Requires local version to have the correct branch checked out
+    # nixpkgs.url = "path:/home/duran/projects/nixpkgs";
+    nixpkgs.url = "github:duranmartin/nixpkgs/python-rocketcea";
   };
 
   outputs = { self, nixpkgs }:
